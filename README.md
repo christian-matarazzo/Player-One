@@ -9,5 +9,4 @@
 - .env.example file creation for git ✅
 - add .env to .gitignore ✅
 - polish the files structure and remove unnecessary files ✅
-- import the API key from the .env file and log it to the console to check if it's working
-- create an API folder with a Rawg.js file that has axios instance with base URL and API key parameter 
+- create an API folder with a Rawg.js file that has axios instance with base URL and API key parameter ✅
