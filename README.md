@@ -21,3 +21,18 @@
 - Add card style ✅
 - Add Filter component to make user search by Genres on a select ✅
 - Add Filter logic and make it work ✅
+
+## CONSIDERATION :
+
+From here, the main site functionality are working. My target was to make a site that can recive a JSON file by API with games data inside, make user search by name initially, and then from genre.
+I will work on the implementation of hot features from here on.
+
+### TO DO LIST :
+
+- Make Home Page
+- Add other filter logic
+- Make a dropdown on search
+- Make single game card with all the infos
+- Try to make a logged user state to put prefered games in
+- Rework style
+- Rework logo
