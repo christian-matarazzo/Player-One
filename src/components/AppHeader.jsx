@@ -1,4 +1,4 @@
-export default function AppHeader({handleSearch, search, setSearch}) {
+export default function AppHeader({ handleSearch, search, setSearch }) {
     return (
         <header>
             <>

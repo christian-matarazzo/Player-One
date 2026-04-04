@@ -18,3 +18,6 @@
 - Make the logic to fetch data from the API and populate an array of games with the results ✅
 - Make refactoring adding logic to App.jsx and passing the games array as a prop to the Navbar component ✅
 - Create a List.jsx component that will receive the array of games as a prop and render a list of cards with the game name and image ✅
+- Add card style ✅
+- Add Filter component to make user search by Genres on a select ✅
+- Add Filter logic and make it work ✅
